@@ -12,7 +12,7 @@
 Homebrew tap から入れる前提です。
 
 ```sh
-brew tap inamuu/homebrew-tap
+brew tap inamuu/tap
 brew install overix
 ```
 
