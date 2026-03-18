@@ -19,10 +19,32 @@ brew install overix
 ## 使い方
 
 ```sh
+overix init
 overix apply -f group/web.yml
 overix apply -f group/web.yml --dry-run
 overix apply -f group/web.yml --target web1,web2
 ```
+
+## 初期化
+
+空のディレクトリで最小構成を作るには `init` を使います。
+
+```sh
+overix init
+```
+
+作成される構成:
+
+```text
+.
+├── inventory.yml
+├── group/
+│   └── web.yml
+└── tasks/
+    └── common.yml
+```
+
+既存ファイルは上書きせず、そのまま残します。
 
 ## ファイル構成
 
